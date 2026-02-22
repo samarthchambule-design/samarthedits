@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/samarthedits/static/css/main.a7fd2543.css",
+    "main.js": "/samarthedits/static/js/main.4bf2ef91.js",
+    "index.html": "/samarthedits/index.html",
+    "main.a7fd2543.css.map": "/samarthedits/static/css/main.a7fd2543.css.map",
+    "main.4bf2ef91.js.map": "/samarthedits/static/js/main.4bf2ef91.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.a7fd2543.css",
+    "static/js/main.4bf2ef91.js"
+  ]
+}
