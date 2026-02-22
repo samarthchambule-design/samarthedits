@@ -2,7 +2,7 @@
   "name": "video-editor-portfolio",
   "version": "1.0.0",
   "private": true,
-  "homepage": "https://samarthchambule-design.github.io/video-editor-portfolio",
+  "homepage": "https://samarthchambule-design.github.io/samarthedits",
   "dependencies": {
     "@emailjs/browser": "^4.4.1",
     "framer-motion": "^10.16.4",
