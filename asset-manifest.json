@@ -1,10 +1,10 @@
 {
   "files": {
-    "main.css": "/samarthedits/static/css/main.fea70c3c.css",
-    "main.js": "/samarthedits/static/js/main.c03d0dab.js",
-    "index.html": "/samarthedits/index.html",
-    "main.fea70c3c.css.map": "/samarthedits/static/css/main.fea70c3c.css.map",
-    "main.c03d0dab.js.map": "/samarthedits/static/js/main.c03d0dab.js.map"
+    "main.css": "./static/css/main.fea70c3c.css",
+    "main.js": "./static/js/main.c03d0dab.js",
+    "index.html": "./index.html",
+    "main.fea70c3c.css.map": "./static/css/main.fea70c3c.css.map",
+    "main.c03d0dab.js.map": "./static/js/main.c03d0dab.js.map"
   },
   "entrypoints": [
     "static/css/main.fea70c3c.css",
